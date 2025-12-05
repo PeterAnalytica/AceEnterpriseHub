@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Ace Enterprise Hub – AcePi Suite & ACA Brain</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #020617;
+      color: #e5e7eb;
+    }
+    header {
+      padding: 24px 24px 12px;
+      background: #020617;
+      border-bottom: 1px solid #1f2937;
+    }
+    header h1 {
+      margin: 0 0 4px;
+      font-size: 22px;
+    }
+    header p {
+      margin: 0;
+      font-size: 13px;
+      opacity: 0.8;
+    }
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 16px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0,1fr));
+      grid-gap: 16px;
+      margin-top: 20px;
+    }
+    @media (max-width: 800px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    .card {
+      background: #020617;
+      border-radius: 16px;
+      border: 1px solid #1f2937;
+      padding: 16px;
+      box-shadow: 0 12px 32px rgba(0,0,0,0.45);
+      position: relative;
+      overflow: hidden;
+    }
+    .card h2 {
+      margin-top: 0;
+      font-size: 16px;
+    }
+    .card p {
+      font-size: 13px;
+      opacity: 0.88;
+    }
+    .tagline {
+      font-size: 12px;
+      opacity: 0.9;
+      margin-top: 4px;
+    }
+    a.button {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid #22c55e;
+      font-size: 13px;
+      text-decoration: none;
+      margin-top: 8px;
+      color: #bbf7d0;
+      background: #022c22;
+    }
+    .pill {
+      display: inline-flex;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      border: 1px solid #4b5563;
+      margin-right: 4px;
+      margin-bottom: 4px;
+    }
+    footer {
+      margin-top: 24px;
+      padding: 16px 0 8px;
+      font-size: 11px;
+      opacity: 0.7;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Ace Enterprise Hub</h1>
+    <p>
+      The integrated environment for Ace Consulting & Analytics (ACA):<br />
+      AcePi Suite · AcePay Lite · ACA Brain · Ace Insights
+    </p>
+    <p class="tagline">
+      Strategizing the Ledger of the New Economy — Bridging Traditional Accounting with On-Chain Finance and Beyond.
+    </p>
+  </header>
+
+  <main>
+    <section>
+      <p style="font-size:13px;opacity:0.9;">
+        Ace Enterprise Hub is your internal control tower. From one page, you can move between:
+      </p>
+      <div>
+        <span class="pill">Bookkeeping & Tax Engine</span>
+        <span class="pill">Multi-Rail Payments</span>
+        <span class="pill">Enterprise Control Hub</span>
+        <span class="pill">Narratives & Signals</span>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2>AcePi Suite</h2>
+        <p>
+          AI-assisted classification, double-entry postings, tax intelligence, FX analysis and multi-chain support
+          for SMEs and hybrid Web2/Web3 businesses.
+        </p>
+        <p class="tagline">
+          Input: CSV / JSON · Output: clean, structured ledger with VAT, WHT, FX & chain context.
+        </p>
+        <a class="button" href="https://peteranalytica.github.io/AcePi/" target="_blank">
+          Open AcePi Suite →
+        </a>
+      </div>
+
+      <div class="card">
+        <h2>AcePay Lite</h2>
+        <p>
+          Multi-rail payment & settlement designer for ACA. Model receipts and payments across fiat, Bitcoin,
+          stablecoins, altcoins, Pi, and traditional rails like bank, POS, Paystack, Opay, Paga and more.
+        </p>
+        <p class="tagline">
+          Output: AcePi-ready JSON entries for goods, services, exams, tuition, subscriptions and investments.
+        </p>
+        <a class="button" href="https://peteranalytica.github.io/AcePayLite/" target="_blank">
+          Open AcePay Lite →
+        </a>
+      </div>
+
+      <div class="card">
+        <h2>ACA Brain</h2>
+        <p>
+          Enterprise Control Hub and “Controller General” for ACA. Reads AcePi JSON snapshots and gives you
+          business, tax, FX, chain and channel signals across departments.
+        </p>
+        <p class="tagline">
+          One view for Accounting, Tax, Audit, On-Chain Analytics, Training & Advisory.
+        </p>
+        <a class="button" href="https://peteranalytica.github.io/ACA-ControlRoom/" target="_blank">
+          Open ACA Brain →
+        </a>
+      </div>
+
+      <div class="card">
+        <h2>Ace Insights</h2>
+        <p>
+          Narrative layer on top of your numbers. Turns AcePi outputs into executive summaries, X/Twitter
+          threads, GM posts, Telegram/Facebook summaries and deep-dive drafts.
+        </p>
+        <p class="tagline">
+          From ledger to language – daily content and strategy driven by real data.
+        </p>
+        <a class="button" href="https://peteranalytica.github.io/AceInsights/" target="_blank">
+          Open Ace Insights →
+        </a>
+      </div>
+    </section>
+
+    <footer>
+      © Ace Consulting & Analytics (ACA) · Ace Insights · Built by Peter Bamidele (@PeterAnalytica) & ACA Brain.<br />
+      Internal prototype environment – not financial advice, but a stewardship and intelligence toolkit.
+    </footer>
+  </main>
+</body>
+</html>
